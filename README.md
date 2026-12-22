@@ -10,7 +10,7 @@
 
 **[Muscat-Toaster 1.0.0 설치 파일 받기](https://github.com/mihioon/muscat-toaster/releases/download/v1.0.0/Muscat-Toaster_1.0.0_x64-setup.exe)** (Windows 64비트)
 
-다른 형식은 [릴리즈 페이지](https://github.com/mihioon/muscat-toaster/releases/latest)에 있어요.
+설치하지 않고 바로 실행하고 싶다면 [Muscat-Toaster.exe](https://github.com/mihioon/muscat-toaster/releases/download/v1.0.0/Muscat-Toaster.exe)를 받으세요.
 
 아직 서명되지 않은 파일이라 Windows가 "PC 보호" 경고를 띄울 수 있어요. 이 페이지에서 받은 파일이 맞다면 **추가 정보 → 실행**을 누르면 설치됩니다.
 
