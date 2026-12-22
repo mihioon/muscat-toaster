@@ -4,6 +4,8 @@
 
 ![알림, 오늘 할 일, 달성표 화면](screenshot.png)
 
+![할 일을 묶음별로 모아 보는 보드 화면](screenshot-board.png)
+
 ## 다운로드
 
 **[Muscat-Toaster 1.0.0 설치 파일 받기](https://github.com/mihioon/muscat-toaster/releases/download/v1.0.0/Muscat-Toaster_1.0.0_x64-setup.exe)** (Windows 64비트)
